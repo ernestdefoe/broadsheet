@@ -23,6 +23,9 @@
         "php": "^8.3",
         "flarum/core": "^2.0"
     },
+    "conflict": {
+        "ernestdefoe/wardrobe": "<1.1.7"
+    },
     "suggest": {
         "flarum/tags": "The section nav, each story's section label and the section pages.",
         "flarum/sticky": "A sticky discussion as the lead story.",
