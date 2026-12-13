@@ -26,9 +26,11 @@ Typeset in Newsreader and IBM Plex Sans Condensed, served from your own forum (n
 
 ```sh
 composer require ernestdefoe/broadsheet
+php flarum extension:enable ernestdefoe-broadsheet
+php flarum cache:clear
 ```
 
-Then enable **Broadsheet** in your admin panel. Settings: nameplate, tagline, the date line, how the lead story is picked, the section tags, the accent color and the fonts.
+You can enable **Broadsheet** in the admin panel instead of with the command. Settings: nameplate, tagline, the date line, how the lead story is picked, the section tags, the accent color and the fonts.
 
 ## Works with
 
