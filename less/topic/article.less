@@ -24,7 +24,7 @@ html:not(#bs) .DiscussionHero--colored {
   --contrast-color: var(--bs-ink);
   background: none;
   color: var(--bs-ink);
-  text-align: left;
+  text-align: start;
   // A forum's own CSS for another theme's hero (a card with a border and a
   // shadow, on dev) must not box the headline in.
   border: 0;
@@ -178,11 +178,12 @@ html:not(#bs) .DiscussionHero-title {
     // initial-letter overlapped the second line instead. Such a post simply
     // has no drop cap.
     > p:not(:has(img, iframe, video)):not(p:not(:has(img, iframe, video)) ~ p):not(:not(p) ~ p)::first-letter {
-      float: left;
+      float: inline-start;
       font-size: 4.1em;
       line-height: 0.8;
       font-weight: 700;
-      padding: 0.1em 0.12em 0 0;
+      padding-block: 0.1em 0;
+      padding-inline: 0 0.12em;
       color: var(--bs-ink);
     }
 
